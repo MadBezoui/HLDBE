@@ -1,0 +1,12 @@
+# Algorithm-specific internal parameters
+fitness:
+  fitm: false
+  sc_method: '0'
+infill:
+  inf: '1a'
+  IT: 1
+  exact_method: 'epsilon'
+env_selection:
+  temp_pop: '0'
+  env_sel_method: 'rank'
+  sel_pop: '4'
